@@ -690,4 +690,4 @@ Semantic Versioning is used: `MAJOR.MINOR.PATCH`.
 The framework version lives in `Testing::#TESTING_VERSION$`.
 
 ## License
-MIT license See [LICENSE](../../LICENSE).
+MIT license See [LICENSE](./LICENSE).
