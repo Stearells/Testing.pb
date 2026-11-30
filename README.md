@@ -689,4 +689,5 @@ Semantic Versioning is used: `MAJOR.MINOR.PATCH`.
 
 The framework version lives in `Testing::#TESTING_VERSION$`.
 
-## LicenseGNU General Public License v3.0. See [LICENSE](../../LICENSE).
+## License
+MIT license See [LICENSE](../../LICENSE).
