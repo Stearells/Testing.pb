@@ -700,4 +700,4 @@ Task, PowerShell- и POSIX-раннеры возвращают `0`, только
 
 ## Лицензия
 
-MIT License См. [LICENSE](../../LICENSE).
+MIT License См. [LICENSE](../../LICENSE.md).
