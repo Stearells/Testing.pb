@@ -700,4 +700,4 @@ Task, PowerShell- и POSIX-раннеры возвращают `0`, только
 
 ## Лицензия
 
-GNU General Public License v3.0. См. [LICENSE](../../LICENSE).
+MIT License См. [LICENSE](../../LICENSE).
